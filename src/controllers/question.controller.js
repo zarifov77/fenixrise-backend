@@ -10,6 +10,8 @@ const listQuestions = async (req, res, next) => {
 
     const filter = { isActive: true };
     if (req.query.examType)   filter.examType   = req.query.examType;
+    if (req.query.topic)      filter.topic      = req.query.topic;
+    if (req.query.subtopic)   filter.subtopic   = req.query.subtopic;
     if (req.query.section)    filter.section    = req.query.section;
     if (req.query.type)       filter.type       = req.query.type;
     if (req.query.difficulty) filter.difficulty = req.query.difficulty;

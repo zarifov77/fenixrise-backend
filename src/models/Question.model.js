@@ -9,13 +9,19 @@ const questionSchema = new mongoose.Schema(
     // ── Classification ────────────────────────────────────────────
     examType: {
       type: String,
-      enum: ["SAT", "IELTS", "TOEFL", "GRE", "GMAT", "ACT", "General"],
+      enum: ["SAT Math", "SAT EBRW", "IELTS", "TOEFL", "GRE", "GMAT", "ACT", "General"],
       required: true,
+    },
+    topic: {
+      type: String,
+      required: true,
+    },
+    subtopic: {
+      type: String,
     },
     section: {
       // e.g. "Math", "Reading", "Writing", "Listening", "Speaking"
       type: String,
-      required: true,
     },
     type: {
       type: String,
